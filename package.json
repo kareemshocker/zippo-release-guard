@@ -1,0 +1,20 @@
+{
+  "name": "zippo-release-guard",
+  "version": "0.1.0",
+  "description": "Check the exact release across local Git, a remote branch and running applications, with worktree containment and evidence receipts.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.13.0" },
+  "bin": { "zippo": "bin/zippo.mjs" },
+  "files": ["bin", "src", "docs", "examples", "test", "README.md", "LICENSE", "SECURITY.md", "CONTRIBUTING.md", "CHANGELOG.md"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node examples/demo.mjs"
+  },
+  "keywords": ["git", "worktree", "deployment", "release", "agents", "verification"],
+  "author": "Kareem Farouk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kareemshocker/zippo-release-guard.git"
+  }
+}

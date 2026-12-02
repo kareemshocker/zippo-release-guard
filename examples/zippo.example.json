@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "my-app",
+      "root": "./my-app",
+      "remote": "origin",
+      "branch": "main",
+      "worktreeRoot": ".zippo/worktrees",
+      "surfaces": [
+        {
+          "name": "Website",
+          "role": "web",
+          "url": "https://app.example.com/release.json",
+          "maxCacheAgeSeconds": 60
+        },
+        {
+          "name": "API",
+          "role": "server",
+          "url": "https://api.example.com/release.json",
+          "maxCacheAgeSeconds": 60
+        }
+      ]
+    }
+  ]
+}
